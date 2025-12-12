@@ -3,12 +3,13 @@ import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { Gato, GatoCreate } from '../../models/gatos/gato.model';
+import { environment } from '../../../environments/environment';
 
 @Injectable({
   providedIn: 'root'
 })
 export class GatosService {
-  private apiUrl = 'http://localhost:8000/gatos';
+  private apiUrl = `${environment.backendApiUrl}/gatos`;
 
   constructor(private http: HttpClient) { }
 

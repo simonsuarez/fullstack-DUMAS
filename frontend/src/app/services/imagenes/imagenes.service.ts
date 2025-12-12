@@ -11,8 +11,8 @@ import { environment } from '../../../environments/environment';
 })
 
 export class ImagenesService {
-  private apiUrl = 'http://localhost:8000/imagenes';
-  private catApiUrl = 'https://api.thecatapi.com/v1';
+  private apiUrl = `${environment.backendApiUrl}/imagenes`;
+  private catApiUrl = environment.catApiUrl;
   private apiKey = environment.catApiKey;
 
   constructor(private http: HttpClient) { }
